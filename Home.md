@@ -1,0 +1,1 @@
+![PCB front view](https://photos.app.goo.gl/1ifbUHjnxBe4L3k66)
