@@ -3,4 +3,4 @@
 
 # STM8
 * [Configuration of  environment.](https://github.com/TG9541/stm8ef/wiki/STM8S-Programming)
-* [Basic UART configuration.](https://github.com/TG9541/stm8ef/wiki/STM8S-Programming)
+* [Basic UART configuration.](http://embedded-lab.com/blog/starting-stm8-microcontrollers/24/)
