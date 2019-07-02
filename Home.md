@@ -1,1 +1,1 @@
-More info about how such device works might be found on Wikipedia: https://en.wikipedia.org/wiki/Ionization_chamber 
+Nuclear radiation sensor with ionization chamber as a detector. Hard to make, IMHO inferior to semiconductor detectors. 
