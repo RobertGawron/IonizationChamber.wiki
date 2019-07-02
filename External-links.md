@@ -1,6 +1,6 @@
 # Principle of ionization chamber work
-[Lots of data, chamber voltage vs sensitivity is especially worth to take a look.](https://physics.fjfi.cvut.cz/files/predmety/02DPD/DPD_03-Ionization_chambers.pdf)
+* [Lots of data, chamber voltage vs sensitivity is especially worth to take a look.](https://physics.fjfi.cvut.cz/files/predmety/02DPD/DPD_03-Ionization_chambers.pdf)
 
 # STM8
-[Configuration of  environment.](https://github.com/TG9541/stm8ef/wiki/STM8S-Programming)
-[Basic UART configuration.](https://github.com/TG9541/stm8ef/wiki/STM8S-Programming)
+* [Configuration of  environment.](https://github.com/TG9541/stm8ef/wiki/STM8S-Programming)
+* [Basic UART configuration.](https://github.com/TG9541/stm8ef/wiki/STM8S-Programming)
