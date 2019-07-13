@@ -9,12 +9,14 @@
 * screen -list
 * find id of the screen session, it's the first number before dot, e.g. below it's 20859
 
-`root@raspberrypi:/home/pi/IonizationChamber/software/Firmware# screen -list
+```
+root@raspberrypi:/home/pi/IonizationChamber/software/Firmware# screen -list
 There is a screen on:
         20859.pts-7.raspberrypi (04/07/19 17:50:35)     (Attached)
 1 Socket in /run/screen/S-root.
 root@raspberrypi:/home/pi/IonizationChamber/software/Firmware#
-`
+```
+
 * screen -S id_of_screen_session -X quit
 
 # Note
