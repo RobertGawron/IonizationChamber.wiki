@@ -1,4 +1,4 @@
-First install tools via apt-get (libusbis needed by stm8flash):
+1.  First install tools via apt-get (libusbis needed by stm8flash):
 
 ```
 apt-get install screen
@@ -9,11 +9,17 @@ apt-get install uncrustify
 apt-get install libusb-1.0-0-dev
 ```
 
-Clone, build and install flasher:
+2. Clone, build and install flasher:
 
 ```
 git clone https://github.com/vdudouyt/stm8flash.git
 cd stm8flash/
 make
 make install
+```
+
+3. Flasher enumerates as USB device, add access to this device for non-root users (so that its possible to flash the chip without being root):
+
+```
+chmod o+w /dev/bus/usb/001/004
 ```
