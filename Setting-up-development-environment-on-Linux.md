@@ -31,4 +31,4 @@ pip3 install pyserial
 chmod o+w /dev/bus/usb/001/004
 ```
 
-In above example, _/dev/bus/usb/001/004_ is where the stm8flash enumerates, you will get id of your stm8flash from error message.
+In above example, _/dev/bus/usb/001/004_ is where the stm8flash enumerates, you will get id of your stm8flash from error message when trying to flash the board.
