@@ -29,7 +29,7 @@ root@raspberrypi:/home/pi/IonizationChamber/software/Firmware#
 
 ## Popular solution: miniterm
 
-User interface of this tool is a total garbage and I don't know why people advice it when question about Linux command line serial port is asked. Don't use it. Really, don't.
+User interface of this tool is a total garbage and I don't know why people advice it when question about Linux command line serial port reader is asked. Don't use it. Really, don't.
 
 ## More info
 [Serial port terminal on Linux](https://unix.stackexchange.com/questions/22545/how-to-connect-to-a-serial-port-as-simple-as-using-ssh)
