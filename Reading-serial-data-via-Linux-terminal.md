@@ -4,7 +4,7 @@
 
 Just make a python script using pyserial and tweak it to data you expect to obtain.
 
-## Out of the box: screen
+## Out of the box solution: screen
 
 **Starting serial port data capture**
 
