@@ -24,8 +24,26 @@ make install
 pip3 install pyserial
 ```
 
+4. Install R libraries, run R in command line:
+```
+pi@raspberrypi:~/IonizationChamber/software/DataAcquisitionFromDevice $ R
 
-4. Stm8flash enumerates as USB device, add access to this device for non-root users (so that its possible to flash the chip without being root):
+R version 3.5.2 (2018-12-20) -- "Eggshell Igloo"
+Copyright (C) 2018 The R Foundation for Statistical Computing
+Platform: arm-unknown-linux-gnueabihf (32-bit)
+```
+
+Type (write yes on next prompts):
+
+```
+install.packages('latticeExtra')
+```
+
+```
+install.packages('gridExtra')
+```
+
+5. Stm8flash enumerates as USB device, add access to this device for non-root users (so that its possible to flash the chip without being root):
 
 ```
 chmod o+w /dev/bus/usb/001/004
