@@ -1,9 +1,17 @@
 # Reading data from serial port
 
+## IMHO best way
+
+Just make a python script using pyserial and tweak it to data you expect to obtain.
+
+## Out of the box: screen
+
+**Starting serial port data capture**
+
 * screen
 * screen /dev/ttyUSB0 9600 (where ttyUSB0 is the id of the serial port)
 
-# Disconnecting from the serial port
+**Disconnecting from the serial port**
 
 * ctrl-a-c
 * screen -list
@@ -19,10 +27,10 @@ root@raspberrypi:/home/pi/IonizationChamber/software/Firmware#
 
 * screen -S id_of_screen_session -X quit
 
-# Note
+## Popular solution: miniterm
 
-Don't use miniterm, it's interface is garbage.
+User interface of this tool is a total garbage and I don't know why people advice it when question about Linux command line serial port is asked. Don't use it. Really, don't.
 
-# More info
+## More info
 [Serial port terminal on Linux](https://unix.stackexchange.com/questions/22545/how-to-connect-to-a-serial-port-as-simple-as-using-ssh)
 [Disconnecting from screen serial port session](https://stackoverflow.com/questions/1509677/kill-detached-screen-session)
