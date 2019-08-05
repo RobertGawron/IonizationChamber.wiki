@@ -1,4 +1,4 @@
-1.  First install tools via apt-get:
+1.  Install tools via apt-get:
 
 ```
 apt-get install screen
@@ -8,6 +8,9 @@ apt-get install doxygen
 apt-get install uncrustify
 apt-get install libusb-1.0-0-dev
 apt-get install python3-pip
+apt-get install texlive-latex-base
+apt-get install texlive-latex-extra
+apt-get install texlive-extra-utils  
 ```
 Libusb is needed by stm8flash.
 
