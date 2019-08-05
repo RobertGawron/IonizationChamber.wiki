@@ -11,6 +11,7 @@ apt-get install python3-pip
 apt-get install texlive-latex-base
 apt-get install texlive-latex-extra
 apt-get install texlive-extra-utils  
+apt-get install poppler-utils
 ```
 Libusb is needed by stm8flash.
 
