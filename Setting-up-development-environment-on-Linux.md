@@ -12,6 +12,7 @@ apt-get install texlive-latex-base
 apt-get install texlive-latex-extra
 apt-get install texlive-extra-utils  
 apt-get install poppler-utils
+apt-get install cmake
 ```
 Libusb is needed by stm8flash.
 
