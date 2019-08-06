@@ -8,3 +8,8 @@
 * [Clock configuration](https://www.st.com/content/ccc/resource/technical/document/application_note/53/9b/a0/2f/a0/1b/47/db/CD00177708.pdf/files/CD00177708.pdf/jcr:content/translations/en.CD00177708.pdf)
 * [Tool that AFAIK can deal with removing unused function (sdcc can't do it)](https://github.com/grytole/stm8builder)
 * [Bug in stm8s_i2c.h related to slave id value](https://community.arm.com/developer/tools-software/tools/f/keil-forum/28439/i2c-error-function-i2c_send7bitaddress)
+
+
+# CMake
+
+* [About "cmake clean" and "out of source build"](https://stackoverflow.com/questions/9680420/looking-for-a-cmake-clean-command-to-clear-up-cmake-output)
