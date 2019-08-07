@@ -13,11 +13,11 @@ Just make a python script using pyserial and tweak it to data you expect to obta
 
 **Disconnecting from the serial port**
 
-* ctrl-a-c
-* screen -list
+* ```ctrl-a-c```
+* ```screen -list```
 * find id of the screen session, it's the first number before dot, e.g. below it's 20859
 
-```
+```console
 root@raspberrypi:/home/pi/IonizationChamber/software/Firmware# screen -list
 There is a screen on:
         20859.pts-7.raspberrypi (04/07/19 17:50:35)     (Attached)
