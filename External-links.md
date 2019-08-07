@@ -13,3 +13,7 @@
 # CMake
 
 * [About "cmake clean" and "out of source build"](https://stackoverflow.com/questions/9680420/looking-for-a-cmake-clean-command-to-clear-up-cmake-output)
+
+
+# GitHub
+* [Github markdown](https://guides.github.com/features/mastering-markdown/)
