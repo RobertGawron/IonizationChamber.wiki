@@ -1,6 +1,6 @@
 1.  Install tools via apt-get:
 
-```
+```console
 apt-get install screen
 apt-get install git
 apt-get install sdcc
@@ -18,19 +18,19 @@ Libusb is needed by stm8flash.
 
 2. Clone, build and install stm8flash:
 
-```
+```console
 git clone https://github.com/vdudouyt/stm8flash.git
 cd stm8flash/
 make
 make install
 ```
 3. Install python libraries.
-```
+```console
 pip3 install pyserial
 ```
 
 4. Install R libraries, run R in command line:
-```
+```console
 pi@raspberrypi:~/IonizationChamber/software/DataAcquisitionFromDevice $ R
 
 R version 3.5.2 (2018-12-20) -- "Eggshell Igloo"
@@ -50,7 +50,7 @@ install.packages('gridExtra')
 
 5. Stm8flash enumerates as USB device, add access to this device for non-root users (so that its possible to flash the chip without being root):
 
-```
+```console
 chmod o+w /dev/bus/usb/001/004
 ```
 
