@@ -28,6 +28,7 @@ make install
 3. Install python libraries.
 ```console
 pip3 install pyserial
+pip3 install pyflakes
 ```
 
 4. Install R libraries, run R in command line:
