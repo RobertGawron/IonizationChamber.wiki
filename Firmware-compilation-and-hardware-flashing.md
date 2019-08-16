@@ -7,7 +7,6 @@ In Software directory create build directory and go into it:
 ```
 mkdir build
 cd build
-cmake -DCMAKE_SYSTEM_NAME=Generic -DCMAKE_C_COMPILER=sdcc Firmware
 ```
 
 Run cmake:
