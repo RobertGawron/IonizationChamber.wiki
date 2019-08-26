@@ -50,6 +50,10 @@ install.packages('latticeExtra')
 install.packages('gridExtra')
 ```
 
+```
+install.packages('Hmisc')
+```
+
 5. Stm8flash enumerates as USB device, add access to this device for non-root users (so that its possible to flash the chip without being root):
 
 ```console
