@@ -60,6 +60,6 @@ In above example, _/dev/bus/usb/001/004_ is where the stm8flash enumerates, you 
 
 6. If additional data is collected via DMM, install:
 
-```
+```console
 pip3 install python-usbtmc
 ``` 
