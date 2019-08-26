@@ -62,4 +62,5 @@ In above example, _/dev/bus/usb/001/004_ is where the stm8flash enumerates, you 
 
 ```console
 pip3 install python-usbtmc
+pip3 install pyusb
 ``` 
