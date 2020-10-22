@@ -12,7 +12,7 @@ cd build
 Run cmake:
 
 ```
-cmake -DCMAKE_SYSTEM_NAME=Generic -DCMAKE_C_COMPILER=sdcc ../Firmware
+cmake -DCMAKE_SYSTEM_NAME=Generic -DCMAKE_C_COMPILER=sdcc ../
 ```
 
 ## Compilation
