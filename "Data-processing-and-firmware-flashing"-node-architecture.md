@@ -1,1 +1,1 @@
-![architecture of the component](https://raw.githubusercontent.com/RobertGawron/IonizationChamber/master/documentation/diagrams/HostArchitecture-1.png)
+![architecture of the component](https://raw.githubusercontent.com/RobertGawron/IonizationChamber/master/Documentation/Diagrams/HostArchitecture-1.png)
