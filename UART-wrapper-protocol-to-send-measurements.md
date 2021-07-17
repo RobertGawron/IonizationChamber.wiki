@@ -8,7 +8,7 @@ The field “msg length” describes amount of bytes the “data” section has.
 
 Definition of the message:
 
-![architecture](https://raw.githubusercontent.com/RobertGawron/IonizationChamber/master/documentation/diagrams/UARTFrameFormat-1.png)
+![architecture](https://raw.githubusercontent.com/RobertGawron/IonizationChamber/master/Documentation/Diagrams/UARTFrameFormat-1.png)
 
 Content of data section in above message is an example and can be different depends on message id, but now only one message is supported and it is as shown above.
 
