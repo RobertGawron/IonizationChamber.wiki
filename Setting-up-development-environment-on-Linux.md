@@ -3,7 +3,7 @@
 ```console
 apt-get install screen git sdcc doxygen uncrustify libusb-1.0-0-dev python3-pip texlive-latex-base texlive-latex-extra texlive-extra-utils poppler-utils cmake cppcheck
 ```
-Libusb is needed by stm8flash.
+Note: libusb is needed by stm8flash.
 
 2. Clone, build and install stm8flash:
 
