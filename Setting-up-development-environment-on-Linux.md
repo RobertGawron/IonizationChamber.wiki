@@ -48,10 +48,3 @@ chmod o+w /dev/bus/usb/001/004
 ```
 
 In above example, _/dev/bus/usb/001/004_ is where the stm8flash enumerates, you will get id of your stm8flash from error message when trying to flash the board.
-
-6. If additional data is collected via DMM, install:
-
-```console
-pip3 install python-usbtmc
-pip3 install pyusb
-``` 
