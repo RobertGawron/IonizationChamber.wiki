@@ -1,19 +1,7 @@
 1.  Install tools via apt-get:
 
 ```console
-apt-get install screen
-apt-get install git
-apt-get install sdcc
-apt-get install doxygen
-apt-get install uncrustify
-apt-get install libusb-1.0-0-dev
-apt-get install python3-pip
-apt-get install texlive-latex-base
-apt-get install texlive-latex-extra
-apt-get install texlive-extra-utils  
-apt-get install poppler-utils
-apt-get install cmake
-apt-get install cppcheck
+apt-get install screen git sdcc doxygen uncrustify libusb-1.0-0-dev python3-pip texlive-latex-base texlive-latex-extra texlive-extra-utils poppler-utils cmake cppcheck
 ```
 Libusb is needed by stm8flash.
 
