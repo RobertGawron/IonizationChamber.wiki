@@ -16,6 +16,7 @@ make install
 3. Install python libraries.
 ```console
 pip3 install pyserial
+pip3 install flake8 flake8-html
 ```
 
 4. Install R libraries, run R in command line:
